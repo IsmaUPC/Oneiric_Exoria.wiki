@@ -18,7 +18,7 @@ _Team Logo_
 
 # About Us
 
-![](https://i.ibb.co/Vx6h8MT/Group-About-Us.png)
+![](https://i.ibb.co/mN0tF2c/Group-About-Us.png)
 
 In order to cover all the areas needed to fulfill the project, each of us has a different responsability in the team. Despite that, we all will be working in those areas which request more dedication and helping each other to achieve the best results on time.
 
