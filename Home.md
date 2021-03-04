@@ -85,4 +85,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-Next >
+[Next >](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/1.-Game-Design-Document)
