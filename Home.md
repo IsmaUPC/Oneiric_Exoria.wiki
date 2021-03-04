@@ -45,13 +45,13 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 
 # Index
 
-1. Game Design Document
-2. Tech Design Document
-3. Production Plan
-4. GUI Design Document
-5. Art Bible
-6. Audio Bible
-7. QA Workflow
+1. [Game Design Document](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/1.-Game-Design-Document)
+2. [Tech Design Document](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/2.-Tech-Design-Document)
+3. [Production Plan](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/3.-Production-Plan)
+4. [GUI Design Document](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/4.-GUI-Design-Document)
+5. [Art Bible](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/5.-Art-Bible)
+6. [Audio Bible](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/6.-Audio-Bible)
+7. [QA Workflow](https://github.com/IsmaUPC/Oneiric_Exoria/wiki/7.-QA-Workflow)
 
 ## Social Media
 
