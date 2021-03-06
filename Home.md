@@ -5,20 +5,20 @@ Welcome to Ilvermorny where magic is a science of study. The students are divide
 
 Oneiric Exoria is a 2d game based on an RPG with turn-based combat. The artistic style is pixel art using tiles with a top-down camera model.  
 
-![](https://i.ibb.co/qm6DSHz/Poster.png)
+![](https://github.com/IsmaUPC/Oneiric_Exoria/blob/master/docs/Wiki/Home/game_title.png)
 _Game Logo_
 
 # The team: 7.H.D [Seven Headed Dragon]
 
 7HD is a group of students from the second year of the Bachelor's degree in Video Game Design and Development in the UPC. The objective of our group in this project as creators of worlds that we are, is to create a magical world based on mystery with a strong story in which the player is immersed. 
 
-![](https://i.ibb.co/fFhd8WR/logo7HD.png)
+![](https://github.com/IsmaUPC/Oneiric_Exoria/blob/master/docs/Wiki/Home/logo_white.png)
 
 _Team Logo_
 
 # About Us
 
-![](https://i.ibb.co/mN0tF2c/Group-About-Us.png)
+![](https://github.com/IsmaUPC/Oneiric_Exoria/blob/master/docs/Wiki/Home/team_photo.png)
 
 In order to cover all the areas needed to fulfill the project, each of us has a different responsability in the team. Despite that, we all will be working in those areas which request more dedication and helping each other to achieve the best results on time.
 
