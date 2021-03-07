@@ -1,7 +1,7 @@
 ## Welcome wizards!
 # Oneiric Exoria
 
-Welcome to Ilvermorny where magic is a science of study. The students are divided into factions which compete with each other to show which one is the best. All magic and knowledge is allowed in the school except dark magic. If used, it would weaken the magical seal that keeps the former founding magician Randalthor locked in the Crazed dimension and allow his escape altering order and creating chaos. Our heroes will infiltrate the parallel dimension called Oneiric to prevent Randalthor from reaching our world. 
+Welcome to Ilvermorny where magic is considered another area in scientific study. The students are divided into factions which compete with each other to show which one is the best. All magic and knowledge is allowed in the school except dark magic. If used, it would weaken the magical seal that keeps the former founding magician, Randalthor locked in the Crazed dimension and allow his scape plans for altering order and creating chaos. Our heroes will infiltrate the parallel dimension called Oneiric to prevent Randalthor from reaching our world. 
 
 Oneiric Exoria is a 2d game based on an RPG with turn-based combat. The artistic style is pixel art using tiles with a top-down camera model.  
 
@@ -10,7 +10,7 @@ _Game Logo_
 
 # The team: 7.H.D [Seven Headed Dragon]
 
-7HD is a group of students from the second year of the Bachelor's degree in Video Game Design and Development in the UPC. The objective of our group in this project as creators of worlds that we are, is to create a magical world based on mystery with a strong story in which the player is immersed. 
+7HD is a group of students from the second year of the Bachelor's degree in Video Game Design and Development in the UPC. The objective of our group for this project as creators of worlds that we are, is to create a magical world based on mystery with a strong story in which the player is immersed. 
 
 ![](https://github.com/IsmaUPC/Oneiric_Exoria/blob/master/docs/Wiki/Home/logo_white.png)
 
