@@ -64,6 +64,7 @@ You can find us at any of our socials down below, by following us you'll find ou
 ~~~
 MIT License
 
+Copyright (c) 2020 Ray
 Copyright (c) 2020 7HD
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
