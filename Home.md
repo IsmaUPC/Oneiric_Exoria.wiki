@@ -6,6 +6,7 @@ Welcome to Lansdowne, one of the few academies where magic is considered another
 Oneiric Exoria is a 2d game based on an RPG with turn-based combat. The artistic style is pixel art using tiles with a top-down camera model.  
 
 ![](https://github.com/IsmaUPC/Oneiric_Exoria/blob/master/docs/Wiki/Home/game_logo.png)
+
 _Game Logo_
 
 # The team: 7.H.D [Seven Headed Dragon]
